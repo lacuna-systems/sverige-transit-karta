@@ -5,9 +5,9 @@
    "id": "sweden",
    "name": "All of Sweden",
    "area": "22 regions",
-   "feed_version": "2026-11-23",
+   "feed_version": "2026-11-30",
    "bbox": [
-    11.6053,
+    11.6043,
     55.6525,
     21.4494,
     65.7996
@@ -15,22 +15,22 @@
    "modes": {
     "tram": 29,
     "metro": 7,
-    "train": 131,
-    "bus": 3513,
+    "train": 126,
+    "bus": 3511,
     "ferry": 57
    },
    "modes_off": [
     "bus",
     "ferry"
    ],
-   "lines": 3737,
-   "stations": 49193
+   "lines": 3730,
+   "stations": 49168
   },
   {
    "id": "vt",
    "name": "Västtrafik",
    "area": "Västra Götaland",
-   "feed_version": "2026-11-23",
+   "feed_version": "2026-11-30",
    "bbox": [
     11.2626,
     57.3881,
@@ -44,13 +44,13 @@
     "ferry": 16
    },
    "lines": 655,
-   "stations": 8410
+   "stations": 8416
   },
   {
    "id": "sl",
    "name": "SL",
    "area": "Stockholm",
-   "feed_version": "2026-11-23",
+   "feed_version": "2026-11-30",
    "bbox": [
     17.5176,
     58.9738,
@@ -61,17 +61,17 @@
     "tram": 12,
     "metro": 7,
     "train": 5,
-    "bus": 539,
+    "bus": 537,
     "ferry": 31
    },
-   "lines": 594,
+   "lines": 592,
    "stations": 5724
   },
   {
    "id": "skane",
    "name": "Skånetrafiken",
    "area": "Skåne",
-   "feed_version": "2026-11-23",
+   "feed_version": "2026-11-30",
    "bbox": [
     12.5792,
     55.3803,
@@ -91,7 +91,7 @@
    "id": "ul",
    "name": "UL",
    "area": "Uppsala",
-   "feed_version": "2026-11-23",
+   "feed_version": "2026-11-30",
    "bbox": [
     16.8744,
     59.5438,
@@ -103,13 +103,13 @@
     "ferry": 1
    },
    "lines": 233,
-   "stations": 3761
+   "stations": 3765
   },
   {
    "id": "otraf",
    "name": "Östgötatrafiken",
    "area": "Östergötland",
-   "feed_version": "2026-11-23",
+   "feed_version": "2026-11-30",
    "bbox": [
     14.8409,
     57.7973,
@@ -122,13 +122,13 @@
     "bus": 113
    },
    "lines": 120,
-   "stations": 1576
+   "stations": 1579
   },
   {
    "id": "jlt",
    "name": "Jönköpings Länstrafik",
    "area": "Jönköping",
-   "feed_version": "2026-11-23",
+   "feed_version": "2026-11-30",
    "bbox": [
     13.315,
     57.0007,
@@ -136,18 +136,18 @@
     58.042
    ],
    "modes": {
-    "train": 9,
+    "train": 10,
     "bus": 85,
     "ferry": 1
    },
-   "lines": 95,
-   "stations": 1635
+   "lines": 96,
+   "stations": 1638
   },
   {
    "id": "halland",
    "name": "Hallandstrafiken",
    "area": "Halland",
-   "feed_version": "2026-11-23",
+   "feed_version": "2026-11-30",
    "bbox": [
     12.1769,
     56.4499,
@@ -164,24 +164,24 @@
    "id": "sormland",
    "name": "Sörmlandstrafiken",
    "area": "Södermanland",
-   "feed_version": "2026-11-23",
+   "feed_version": "2026-11-30",
    "bbox": [
     15.8125,
-    58.6913,
+    58.7007,
     17.5284,
     59.4469
    ],
    "modes": {
-    "bus": 121
+    "bus": 119
    },
-   "lines": 121,
-   "stations": 1998
+   "lines": 119,
+   "stations": 1978
   },
   {
    "id": "krono",
    "name": "Länstrafiken Kronoberg",
    "area": "Kronoberg",
-   "feed_version": "2026-11-23",
+   "feed_version": "2026-11-30",
    "bbox": [
     13.2946,
     56.2779,
@@ -189,16 +189,16 @@
     57.2884
    ],
    "modes": {
-    "bus": 137
+    "bus": 138
    },
-   "lines": 137,
+   "lines": 138,
    "stations": 1591
   },
   {
    "id": "klt",
    "name": "Kalmar länstrafik",
    "area": "Kalmar",
-   "feed_version": "2026-11-23",
+   "feed_version": "2026-11-30",
    "bbox": [
     15.313,
     56.3529,
@@ -217,25 +217,25 @@
    "id": "blekinge",
    "name": "Blekingetrafiken",
    "area": "Blekinge",
-   "feed_version": "2026-11-23",
+   "feed_version": "2026-11-30",
    "bbox": [
-    14.3182,
-    56.037,
-    16.006,
-    56.4837
+    14.5443,
+    56.0366,
+    16.0123,
+    56.462
    ],
    "modes": {
-    "bus": 86,
+    "bus": 84,
     "ferry": 5
    },
-   "lines": 91,
-   "stations": 1018
+   "lines": 89,
+   "stations": 957
   },
   {
    "id": "gotland",
    "name": "Region Gotland",
    "area": "Gotland",
-   "feed_version": "2026-11-23",
+   "feed_version": "2026-11-30",
    "bbox": [
     18.1461,
     57.1068,
@@ -252,7 +252,7 @@
    "id": "varm",
    "name": "Värmlandstrafik",
    "area": "Värmland",
-   "feed_version": "2026-11-23",
+   "feed_version": "2026-11-30",
    "bbox": [
     12.1144,
     59.1216,
@@ -261,16 +261,16 @@
    ],
    "modes": {
     "train": 5,
-    "bus": 127
+    "bus": 128
    },
-   "lines": 132,
+   "lines": 133,
    "stations": 1760
   },
   {
    "id": "orebro",
    "name": "Länstrafiken Örebro",
    "area": "Örebro",
-   "feed_version": "2026-11-23",
+   "feed_version": "2026-11-30",
    "bbox": [
     14.4601,
     58.8544,
@@ -287,24 +287,24 @@
    "id": "vastmanland",
    "name": "VL",
    "area": "Västmanland",
-   "feed_version": "2026-11-23",
+   "feed_version": "2026-11-30",
    "bbox": [
-    15.6793,
-    59.3964,
-    16.7879,
-    60.1302
+    15.6819,
+    59.3967,
+    16.7799,
+    60.1294
    ],
    "modes": {
-    "bus": 58
+    "bus": 59
    },
-   "lines": 58,
-   "stations": 1099
+   "lines": 59,
+   "stations": 1107
   },
   {
    "id": "dt",
    "name": "Dalatrafik",
    "area": "Dalarna",
-   "feed_version": "2026-11-23",
+   "feed_version": "2026-11-30",
    "bbox": [
     13.0257,
     60.0704,
@@ -315,13 +315,13 @@
     "bus": 191
    },
    "lines": 191,
-   "stations": 3703
+   "stations": 3702
   },
   {
    "id": "xt",
    "name": "X-trafik",
    "area": "Gävleborg",
-   "feed_version": "2026-11-23",
+   "feed_version": "2026-11-30",
    "bbox": [
     15.7082,
     60.416,
@@ -330,16 +330,16 @@
    ],
    "modes": {
     "train": 6,
-    "bus": 90
+    "bus": 94
    },
-   "lines": 96,
-   "stations": 2287
+   "lines": 100,
+   "stations": 2290
   },
   {
    "id": "dintur",
    "name": "Din Tur",
    "area": "Västernorrland",
-   "feed_version": "2026-11-23",
+   "feed_version": "2026-11-30",
    "bbox": [
     15.2102,
     62.219,
@@ -356,24 +356,24 @@
    "id": "jamtland",
    "name": "Länstrafiken Jämtland",
    "area": "Jämtland",
-   "feed_version": "2026-11-23",
+   "feed_version": "2026-11-30",
    "bbox": [
-    12.678,
-    62.0332,
-    17.7846,
-    64.8771
+    12.6933,
+    61.8261,
+    17.8168,
+    64.9707
    ],
    "modes": {
-    "bus": 98
+    "bus": 95
    },
-   "lines": 98,
-   "stations": 1867
+   "lines": 95,
+   "stations": 1834
   },
   {
    "id": "vasterbotten",
    "name": "Länstrafiken Västerbotten",
    "area": "Västerbotten",
-   "feed_version": "2026-11-23",
+   "feed_version": "2026-11-30",
    "bbox": [
     15.1432,
     63.564,
@@ -390,7 +390,7 @@
    "id": "norrbotten",
    "name": "Länstrafiken Norrbotten",
    "area": "Norrbotten",
-   "feed_version": "2026-11-23",
+   "feed_version": "2026-11-30",
    "bbox": [
     17.1692,
     64.3338,
@@ -407,7 +407,7 @@
    "id": "trains",
    "name": "Long-distance trains",
    "area": "SJ, Snälltåget, Tågab, MTRX",
-   "feed_version": "2026-11-22",
+   "feed_version": "2026-11-29",
    "bbox": [
     9.9353,
     47.4542,
@@ -415,10 +415,10 @@
     68.4288
    ],
    "modes": {
-    "train": 63
+    "train": 57
    },
-   "lines": 63,
-   "stations": 211
+   "lines": 57,
+   "stations": 210
   }
  ]
 }
